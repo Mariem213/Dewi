@@ -1,0 +1,823 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<title>Template</title>
+
+	<!-- Bootstrap -->
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+		integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous" />
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css" />
+
+	<!-- CSS files -->
+	<link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+	<!-- loader -->
+	<div class="loader" id="loader">
+		<div class="loader-inner">
+			<div class="circle"></div>
+		</div>
+	</div>
+
+	<!-- Navbar -->
+	<nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+		<div class="container">
+			<a class="navbar-brand fw-bold fs-2" href="#">Dewi</a>
+			<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+				<span class="navbar-toggler-icon"></span>
+			</button>
+			<div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+				<ul class="navbar-nav me-auto mb-2 mb-lg-0 text-center text-lg-start">
+					<li class="nav-item">
+						<a class="nav-link active d-inline-block" aria-current="page" href="#">Home</a>
+					</li>
+					<li class="nav-item">
+						<a class="nav-link d-inline-block" href="#aboutUs">about</a>
+					</li>
+					<li class="nav-item">
+						<a class="nav-link d-inline-block" href="#services">services</a>
+					</li>
+					<li class="nav-item">
+						<a class="nav-link d-inline-block" href="#featuresSection">portfolio</a>
+					</li>
+					<li class="nav-item">
+						<a class="nav-link d-inline-block" href="#teams">team</a>
+					</li>
+					<li class="nav-item dropdown">
+						<a class="nav-link dropdown-toggle d-inline-block" href="#" role="button"
+							data-bs-toggle="dropdown" aria-expanded="false">
+							Dropdown
+						</a>
+						<ul class="dropdown-menu">
+							<li><a class="dropdown-item" href="#">Action</a></li>
+							<li><a class="dropdown-item" href="#">Another action</a></li>
+							<li>
+								<hr class="dropdown-divider" />
+							</li>
+							<li>
+								<a class="dropdown-item" href="#">Something else here</a>
+							</li>
+						</ul>
+					</li>
+					<li class="nav-item">
+						<a class="nav-link d-inline-block" href="#contact">contact</a>
+					</li>
+				</ul>
+
+				<a href="#" class="btn btn-outline-light ms-lg-3">Get Started</a>
+			</div>
+		</div>
+	</nav>
+
+	<!-- Header -->
+	<header class="position-relative">
+		<img src="images/hero-bg.jpg" class="img-fluid w-100 vh-100 object-fit-cover" alt="" />
+		<div class="overlay position-absolute top-0 start-0 w-100 h-100"></div>
+		<div class="contentHeader position-absolute top-50 start-50 translate-middle text-white text-center">
+			<h1 class="display-4 fw-bold">PLAN. LAUNCH. GROW.</h1>
+			<p class="lead">
+				We are team of talented designers making websites with Bootstrap
+			</p>
+			<div class="d-flex flex-column flex-sm-row justify-content-center gap-3 mt-3">
+				<a href="#" class="btn btn-primary text-uppercase">Get Started</a>
+				<a href="#" class="d-flex align-items-center">
+					<i class="bi bi-play-circle fs-3 me-2"></i> <span>Watch Video</span>
+				</a>
+			</div>
+		</div>
+	</header>
+
+	<!-- About -->
+	<section class="aboutUs my-5" id="aboutUs">
+		<div class="container">
+			<div class="row row-cols-1 row-cols-lg-2 g-5">
+				<div>
+					<h2 class="mb-3 fw-bold">
+						Voluptatem dignissimos provident laboris nisi ut aliquip ex ea
+						commodo
+					</h2>
+					<img src="images/about.jpg" class="img-fluid rounded mb-3" alt="" />
+					<p>
+						Ut fugiat ut sunt quia veniam. Voluptate perferendis perspiciatis
+						quod nisi et. Placeat debitis quia recusandae odit et consequatur
+						voluptatem. Dignissimos pariatur consectetur fugiat voluptas ea.
+					</p>
+					<p>
+						Temporibus nihil enim deserunt sed ea. Provident sit expedita aut
+						cupiditate nihil vitae quo officia vel. Blanditiis eligendi
+						possimus et in cum. Quidem eos ut sint rem veniam qui. Ut ut
+						repellendus nobis tempore doloribus debitis explicabo similique
+						sit. Accusantium sed ut omnis beatae neque deleniti repellendus.
+					</p>
+				</div>
+				<div>
+					<p class="fst-italic text-muted">
+						Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+						eiusmod tempor incididunt ut labore et dolore magna aliqua.
+					</p>
+					<ul class="list-unstyled">
+						<li class="d-flex mb-2">
+							<i class="bi bi-check-circle-fill me-2"></i>
+							Ullamco laboris nisi ut aliquip ex ea commodo consequat.
+						</li>
+						<li class="d-flex mb-2">
+							<i class="bi bi-check-circle-fill me-2"></i>
+							Duis aute irure dolor in reprehenderit in voluptate velit.
+						</li>
+						<li class="d-flex mb-4">
+							<i class="bi bi-check-circle-fill me-2"></i>
+							Ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis
+							aute irure dolor in reprehenderit in voluptate trideta
+							storacalaperda mastiro dolore eu fugiat nulla pariatur.
+						</li>
+					</ul>
+					<p>
+						Ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute
+						irure dolor in reprehenderit in voluptate velit esse cillum dolore
+						eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non
+						proident
+					</p>
+					<img src="images/about-2.jpg" class="img-fluid rounded" alt="" />
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- Timer -->
+	<section class="timer py-5">
+		<div class="container">
+			<div class="row justify-content-center">
+				<div class="col-12 col-sm-6 col-lg-3 mb-4">
+					<div class="card p-3 shadow-sm d-flex flex-row align-items-center">
+						<i class="bi bi-emoji-smile display-5 me-3"></i>
+						<div>
+							<h5 class="card-title">232</h5>
+							<p class="card-text mb-0">Happy Clients</p>
+						</div>
+					</div>
+				</div>
+
+				<div class="col-12 col-sm-6 col-lg-3 mb-4">
+					<div class="card p-3 shadow-sm d-flex flex-row align-items-center">
+						<i class="bi bi-journal-richtext display-5 me-3"></i>
+						<div>
+							<h5 class="card-title">521</h5>
+							<p class="card-text mb-0">Projects</p>
+						</div>
+					</div>
+				</div>
+
+				<div class="col-12 col-sm-6 col-lg-3 mb-4">
+					<div class="card p-3 shadow-sm d-flex flex-row align-items-center">
+						<i class="bi bi-headset display-5 me-3"></i>
+						<div>
+							<h5 class="card-title">1463</h5>
+							<p class="card-text mb-0">Hours Of Support</p>
+						</div>
+					</div>
+				</div>
+
+				<div class="col-12 col-sm-6 col-lg-3 mb-4">
+					<div class="card p-3 shadow-sm d-flex flex-row align-items-center">
+						<i class="bi bi-people display-5 me-3"></i>
+						<div>
+							<h5 class="card-title">15</h5>
+							<p class="card-text mb-0">Hard Workers</p>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- Services -->
+	<section class="services py-5" id="services">
+		<div class="container">
+			<div class="title mb-5">
+				<div class="first d-flex align-items-center">
+					<h6 class="text-uppercase me-3">Services</h6>
+					<div class="line"></div>
+				</div>
+				<h2 class="fw-bold">Featured Services</h2>
+			</div>
+
+			<div class="row g-4">
+				<div class="col-md-4">
+					<div class="service-card">
+						<div class="service-img">
+							<img src="images/services-1.jpg" alt="" />
+						</div>
+						<div class="service-allContent">
+							<div class="service-icon">
+								<i class="bi bi-activity"></i>
+							</div>
+							<div class="service-content">
+								<h4>Nesciunt Mete</h4>
+								<p>
+									Provident nihil minus qui consequatur non omnis maiores. Eos
+									accusantium minus dolores iure perferendis.
+								</p>
+							</div>
+						</div>
+					</div>
+				</div>
+
+				<div class="col-md-4">
+					<div class="service-card">
+						<div class="service-img">
+							<img src="images/services-2.jpg" alt="" />
+						</div>
+						<div class="service-allContent">
+							<div class="service-icon">
+								<i class="bi bi-broadcast"></i>
+							</div>
+							<div class="service-content">
+								<h4>Eosle Commodi</h4>
+								<p>
+									Ut autem aut autem non a. Sint sit sit facilis nam iusto
+									sint. Libero corrupti neque eum hic non ut nesciunt dolorem.
+								</p>
+							</div>
+						</div>
+					</div>
+				</div>
+
+				<div class="col-md-4">
+					<div class="service-card">
+						<div class="service-img">
+							<img src="images/services-3.jpg" alt="" />
+						</div>
+						<div class="service-allContent">
+							<div class="service-icon">
+								<i class="bi bi-camera"></i>
+							</div>
+							<div class="service-content">
+								<h4>Ledo Markt</h4>
+								<p>
+									Ut excepturi voluptatem nisi sed. Quidem fuga consequatur.
+									Minus ea aut. Vel qui id voluptas adipisci eos earum
+									corrupti.
+								</p>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- Clients -->
+	<section class="clients py-5">
+		<div class="container">
+			<div class="row g-4 g-md-0">
+				<div class="col-4 col-md-2">
+					<img class="img-fluid w-50" src="images/client-1.png" alt="" />
+				</div>
+				<div class="col-4 col-md-2">
+					<img class="img-fluid w-50" src="images/client-2.png" alt="" />
+				</div>
+				<div class="col-4 col-md-2">
+					<img class="img-fluid w-50" src="images/client-3.png" alt="" />
+				</div>
+				<div class="col-4 col-md-2">
+					<img class="img-fluid w-50" src="images/client-4.png" alt="" />
+				</div>
+				<div class="col-4 col-md-2">
+					<img class="img-fluid w-50" src="images/client-5.png" alt="" />
+				</div>
+				<div class="col-4 col-md-2">
+					<img class="img-fluid w-50" src="images/client-6.png" alt="" />
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- Features -->
+	<section class="features-section py-5" id="featuresSection">
+		<div class="container">
+			<div class="row mb-4 g-3">
+				<div class="col-12 col-sm-6 col-md-6 col-lg-3">
+					<div class="feature-box active" onclick="changeContent('icon1')">
+						<i class="bi bi-binoculars"></i>
+						<h4>Modi sit est dela pireda nest</h4>
+					</div>
+				</div>
+				<div class="col-12 col-sm-6 col-md-6 col-lg-3">
+					<div class="feature-box" onclick="changeContent('icon2')">
+						<i class="bi bi-box"></i>
+						<h4>Unde praesent mara setra le</h4>
+					</div>
+				</div>
+				<div class="col-12 col-sm-6 col-md-6 col-lg-3">
+					<div class="feature-box" onclick="changeContent('icon3')">
+						<i class="bi bi-brightness-high"></i>
+						<h4>Pariatur explica nitro dela</h4>
+					</div>
+				</div>
+				<div class="col-12 col-sm-6 col-md-6 col-lg-3">
+					<div class="feature-box" onclick="changeContent('icon4')">
+						<i class="bi bi-command"></i>
+						<h4>Nostrum qui dile node</h4>
+					</div>
+				</div>
+			</div>
+
+			<div class="row" id="content">
+				<div class="col-md-6">
+					<h3 id="content-title">
+						Voluptatem dignissimos provident quasi corporis voluptates sit
+						assumenda.
+					</h3>
+					<p id="content-sub" class="fst-italic lorem text-muted">
+						Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+						eiusmod tempor incididunt ut labore et dolore magna aliqua.
+					</p>
+					<ul id="content-list" class="list-unstyled">
+						<li>
+							<i class="bi bi-check2-all"></i> Ullamco laboris nisi ut aliquip
+							ex ea commodo consequat.
+						</li>
+						<li>
+							<i class="bi bi-check2-all"></i> Duis aute irure dolor in
+							reprehenderit in voluptate velit.
+						</li>
+						<li>
+							<i class="bi bi-check2-all"></i> Ullamco laboris nisi ut aliquip
+							ex ea commodo consequat.
+						</li>
+					</ul>
+					<p id="content-desc">
+						Ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute
+						irure dolor in reprehenderit in voluptate velit esse cillum dolore
+						eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non
+						proident, sunt in culpa qui officia deserunt mollit anim id est
+						laborum
+					</p>
+				</div>
+				<div class="col-md-6">
+					<img id="content-img" src="images/working-1.jpg" alt="Feature" class="img-fluid rounded" />
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- Checking -->
+	<section class="checking py-5">
+		<div class="container">
+			<div class="title mb-5">
+				<div class="first d-flex align-items-center">
+					<h6 class="text-uppercase me-3">Services</h6>
+					<div class="line"></div>
+				</div>
+				<h2 class="fw-bold">CHECK OUR SERVICES</h2>
+			</div>
+			<div class="row justify-content-center">
+				<div class="col-12 col-sm-6 mb-4">
+					<div class="card px-3 py-5 shadow-sm d-flex flex-row">
+						<i class="bi bi-briefcase display-5 me-3 px-3"></i>
+						<div>
+							<h4 class="card-title">Lorem Ipsum</h4>
+							<p class="card-text mb-0">
+								Voluptatum deleniti atque corrupti quos dolores et quas
+								molestias excepturi sint occaecati cupiditate non provident
+							</p>
+						</div>
+					</div>
+				</div>
+
+				<div class="col-12 col-sm-6 mb-4">
+					<div class="card px-3 py-5 shadow-sm d-flex flex-row">
+						<i class="bi bi-card-checklist display-5 me-3 px-3"></i>
+						<div>
+							<h4 class="card-title">Dolor Sitema</h4>
+							<p class="card-text mb-0">
+								Minim veniam, quis nostrud exercitation ullamco laboris nisi
+								ut aliquip ex ea commodo consequat tarad limino ata
+							</p>
+						</div>
+					</div>
+				</div>
+
+				<div class="col-12 col-sm-6 mb-4">
+					<div class="card px-3 py-5 shadow-sm d-flex flex-row">
+						<i class="bi bi-bar-chart display-5 me-3 px-3"></i>
+						<div>
+							<h4 class="card-title">Sed ut perspiciatis</h4>
+							<p class="card-text mb-0">
+								Duis aute irure dolor in reprehenderit in voluptate velit esse
+								cillum dolore eu fugiat nulla pariatur
+							</p>
+						</div>
+					</div>
+				</div>
+
+				<div class="col-12 col-sm-6 mb-4">
+					<div class="card px-3 py-5 shadow-sm d-flex flex-row">
+						<i class="bi bi-binoculars display-5 me-3 px-3"></i>
+						<div>
+							<h4 class="card-title">Magni Dolores</h4>
+							<p class="card-text mb-0">
+								Excepteur sint occaecat cupidatat non proident, sunt in culpa
+								qui officia deserunt mollit anim id est laborum
+							</p>
+						</div>
+					</div>
+				</div>
+
+				<div class="col-12 col-sm-6 mb-4">
+					<div class="card px-3 py-5 shadow-sm d-flex flex-row">
+						<i class="bi bi-brightness-high display-5 me-3 px-3"></i>
+						<div>
+							<h4 class="card-title">Nemo Enim</h4>
+							<p class="card-text mb-0">
+								At vero eos et accusamus et iusto odio dignissimos ducimus qui
+								blanditiis praesentium voluptatum deleniti atque
+							</p>
+						</div>
+					</div>
+				</div>
+
+				<div class="col-12 col-sm-6 mb-4">
+					<div class="card px-3 py-5 shadow-sm d-flex flex-row">
+						<i class="bi bi-calendar4-week display-5 me-3 px-3"></i>
+						<div>
+							<h4 class="card-title">Eiusmod Tempor</h4>
+							<p class="card-text mb-0">
+								Et harum quidem rerum facilis est et expedita distinctio. Nam
+								libero tempore, cum soluta nobis est eligendi
+							</p>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- Reviews -->
+	<section class="reviews py-5">
+		<div class="container-fluid">
+			<div id="carouselExampleIndicators carouselExampleAutoplaying" data-bs-ride="carousel"
+				class="carousel slide">
+				<div class="carousel-indicators">
+					<button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0"
+						class="active" aria-current="true" aria-label="Slide 1"></button>
+					<button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"
+						aria-label="Slide 2"></button>
+					<button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2"
+						aria-label="Slide 3"></button>
+					<button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="3"
+						aria-label="Slide 4"></button>
+					<button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="4"
+						aria-label="Slide 5"></button>
+				</div>
+				<div class="carousel-inner z-3">
+					<div class="carousel-item active text-center">
+						<img src="images/testimonials-1.jpg" alt="testimonials-1" />
+						<h3>Saul Goodman</h3>
+						<h4>Ceo &amp; Founder</h4>
+						<div class="stars m-3">
+							<i class="bi bi-star-fill"></i>
+							<i class="bi bi-star-fill"></i>
+							<i class="bi bi-star-fill"></i>
+							<i class="bi bi-star-fill"></i>
+							<i class="bi bi-star-fill"></i>
+						</div>
+						<p class="mb-5">
+							<i class="bi bi-quote quote-icon-left"></i>
+							<span>
+								Proin iaculis purus consequat sem cure digni ssim donec
+								porttitora entum suscipit rhoncus. Accusantium quam, ultricies
+								eget id, aliquam eget nibh et. Maecen aliquam, risus at
+								semper.
+							</span>
+							<i class="bi bi-quote quote-icon-right"></i>
+						</p>
+					</div>
+					<div class="carousel-item text-center">
+						<img src="images/testimonials-2.jpg" alt="testimonials-2" />
+						<h3>Sara Wilsson</h3>
+						<h4>Designer</h4>
+						<div class="stars m-3">
+							<i class="bi bi-star-fill"></i>
+							<i class="bi bi-star-fill"></i>
+							<i class="bi bi-star-fill"></i>
+							<i class="bi bi-star-fill"></i>
+							<i class="bi bi-star-fill"></i>
+						</div>
+						<p class="mb-5">
+							<i class="bi bi-quote quote-icon-left"></i>
+							<span>
+								Export tempor illum tamen malis malis eram quae irure esse
+								labore quem cillum quid cillum eram malis quorum velit fore
+								eram velit sunt aliqua noster fugiat irure amet legam anim
+								culpa.
+							</span>
+							<i class="bi bi-quote quote-icon-right"></i>
+						</p>
+					</div>
+					<div class="carousel-item text-center">
+						<img src="images/testimonials-3.jpg" alt="testimonials-3" />
+						<h3>Jena Karlis</h3>
+						<h4>Store Owner</h4>
+						<div class="stars m-3">
+							<i class="bi bi-star-fill"></i>
+							<i class="bi bi-star-fill"></i>
+							<i class="bi bi-star-fill"></i>
+							<i class="bi bi-star-fill"></i>
+							<i class="bi bi-star-fill"></i>
+						</div>
+						<p class="mb-5">
+							<i class="bi bi-quote quote-icon-left"></i>
+							<span>
+								Enim nisi quem export duis labore cillum quae magna enim sint
+								quorum nulla quem veniam duis minim tempor labore quem eram
+								duis noster aute amet eram fore quis sint minim.
+							</span>
+							<i class="bi bi-quote quote-icon-right"></i>
+						</p>
+					</div>
+					<div class="carousel-item text-center">
+						<img src="images/testimonials-4.jpg" alt="testimonials-4" />
+						<h3>Matt Brandon</h3>
+						<h4>Freelancer</h4>
+						<div class="stars m-3">
+							<i class="bi bi-star-fill"></i>
+							<i class="bi bi-star-fill"></i>
+							<i class="bi bi-star-fill"></i>
+							<i class="bi bi-star-fill"></i>
+							<i class="bi bi-star-fill"></i>
+						</div>
+						<p class="mb-5">
+							<i class="bi bi-quote quote-icon-left"></i>
+							<span>
+								Fugiat enim eram quae cillum dolore dolor amet nulla culpa
+								multos export minim fugiat minim velit minim dolor enim duis
+								veniam ipsum anim magna sunt elit fore quem dolore labore
+								illum veniam.
+							</span>
+							<i class="bi bi-quote quote-icon-right"></i>
+						</p>
+					</div>
+					<div class="carousel-item text-center">
+						<img src="images/testimonials-5.jpg" alt="testimonials-5" />
+
+						<h3>John Larson</h3>
+						<h4>Entrepreneur</h4>
+						<div class="stars m-3">
+							<i class="bi bi-star-fill"></i>
+							<i class="bi bi-star-fill"></i>
+							<i class="bi bi-star-fill"></i>
+							<i class="bi bi-star-fill"></i>
+							<i class="bi bi-star-fill"></i>
+						</div>
+						<p class="mb-5">
+							<i class="bi bi-quote quote-icon-left"></i>
+							<span>
+								Quis quorum aliqua sint quem legam fore sunt eram irure aliqua
+								veniam tempor noster veniam enim culpa labore duis sunt culpa
+								nulla illum cillum fugiat legam esse veniam culpa fore nisi
+								cillum quid.
+							</span>
+							<i class="bi bi-quote quote-icon-right"></i>
+						</p>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- Teams -->
+	<section class="teams py-5" id="teams">
+		<div class="container">
+			<div class="title mb-5">
+				<div class="first d-flex align-items-center">
+					<h6 class="text-uppercase me-3">Team</h6>
+					<div class="line"></div>
+				</div>
+				<h2 class="fw-bold">CHECK OUR TEAM</h2>
+			</div>
+
+			<div class="row g-4">
+				<div
+					class="col-md-8 col-lg-6 col-xl-4 justify-content-md-center align-items-md-center m-md-auto mb-md-3">
+					<div class="teams-card">
+						<div class="teams-img">
+							<img src="images/team-1.jpg" alt="" />
+						</div>
+						<div class="teams-allContent">
+							<div class="teams-content">
+								<h4>Walter White</h4>
+								<hr>
+								<div class="teamsSocialContent">
+									<p class="lorem text-muted">Chief Executive Officer</p>
+									<div class="social">
+										<a href="#"><i class="bi bi-x"></i></a>
+										<a href="#"><i class="bi bi-facebook"></i></a>
+										<a href="#"><i class="bi bi-instagram"></i></a>
+										<a href="#"><i class="bi bi-linkedin"></i></a>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+
+				<div
+					class="col-md-8 col-lg-6 col-xl-4  justify-content-md-center align-items-md-center m-md-auto mb-md-3">
+					<div class="teams-card">
+						<div class="teams-img">
+							<img src="images/team-2.jpg" alt="" />
+						</div>
+						<div class="teams-allContent">
+							<div class="teams-content">
+								<h4>Sarah Jhonson</h4>
+								<hr>
+								<div class="teamsSocialContent">
+									<p class="lorem text-muted">Product Manager</p>
+									<div class="social">
+										<a href="#"><i class="bi bi-x"></i></a>
+										<a href="#"><i class="bi bi-facebook"></i></a>
+										<a href="#"><i class="bi bi-instagram"></i></a>
+										<a href="#"><i class="bi bi-linkedin"></i></a>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+
+				<div
+					class="col-md-8 col-lg-6 col-xl-4 justify-content-md-center align-items-md-center m-md-auto mb-md-3">
+					<div class="teams-card">
+						<div class="teams-img">
+							<img src="images/team-3.jpg" alt="" />
+						</div>
+						<div class="teams-allContent">
+							<div class="teams-content">
+								<h4>William Anderson</h4>
+								<hr>
+								<div class="teamsSocialContent">
+									<p class="lorem text-muted">CTO</p>
+									<div class="social">
+										<a href="#"><i class="bi bi-x"></i></a>
+										<a href="#"><i class="bi bi-facebook"></i></a>
+										<a href="#"><i class="bi bi-instagram"></i></a>
+										<a href="#"><i class="bi bi-linkedin"></i></a>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- Contact -->
+	<section class="contact py-5" id="contact">
+		<div class="container">
+			<div class="title mb-5">
+				<div class="first d-flex align-items-center">
+					<h6 class="text-uppercase me-3">Contact</h6>
+					<div class="line"></div>
+				</div>
+				<h2 class="fw-bold">Necessitatibus eius consequatur</h2>
+			</div>
+
+			<div class="row">
+				<div class="col-md-6 contact-info">
+					<div class="row mb-3 g-5 g-md-0">
+						<div class="col-md-12">
+							<div class="info-box text-center p-4 shadow-sm">
+								<i class="bi bi-geo-alt contact-icon"></i>
+								<h5 class="fw-bold mt-2">Address</h5>
+								<p>Egypt - Menoufia - Shebin Elkom</p>
+							</div>
+						</div>
+					</div>
+
+					<div class="row g-5 g-md-0">
+						<div class="col-md-6">
+							<div class="info-box text-center p-4 shadow-sm">
+								<i class="bi bi-telephone contact-icon"></i>
+								<h5 class="fw-bold mt-2">Call Us</h5>
+								<p>+20102280355</p>
+							</div>
+						</div>
+
+						<div class="col-md-6">
+							<div class="info-box text-center p-4 shadow-sm">
+								<i class="bi bi-envelope contact-icon"></i>
+								<h5 class="fw-bold mt-2">Email Us</h5>
+								<p>mariem@gmail.com</p>
+							</div>
+						</div>
+					</div>
+				</div>
+
+				<div class="col-md-6 contact-form g-5 g-md-0">
+					<form class="form p-4 shadow-sm bg-white">
+						<div class="row gy-3">
+							<div class="col-md-6">
+								<input type="text" name="name" class="form-control" placeholder="Your Name" required />
+							</div>
+							<div class="col-md-6">
+								<input type="email" name="email" class="form-control" placeholder="Your Email"
+									required />
+							</div>
+							<div class="col-12">
+								<input type="text" name="subject" class="form-control" placeholder="Subject" required />
+							</div>
+							<div class="col-12">
+								<textarea name="message" class="form-control" rows="5" placeholder="Message"
+									required></textarea>
+							</div>
+							<div class="col-12 col-lg-6 text-center m-auto">
+								<button type="submit" class="btn btn-danger rounded-pill px-4 py-2 mt-3">Send
+									Message</button>
+							</div>
+						</div>
+					</form>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- Footer -->
+	<footer id="footer" class="pt-5">
+		<div class="container">
+			<div class="row gy-4">
+				<div class="col-lg-3 col-md-6">
+					<h3 class="fw-bold">Dewi</h3>
+					<p>
+						Egypt, Menoufia <br>
+						Shiben Elkom<br><br>
+						<strong>Phone:</strong> +20 102 280 355<br>
+						<strong>Email:</strong> mariem.elgendy213@gmail.com<br>
+					</p>
+					<div class="social-links mt-3">
+						<a href="#"><i class="bi bi-twitter"></i></a>
+						<a href="#"><i class="bi bi-facebook"></i></a>
+						<a href="#"><i class="bi bi-instagram"></i></a>
+						<a href="#"><i class="bi bi-linkedin"></i></a>
+					</div>
+				</div>
+
+				<div class="col-lg-2 col-md-6 footer-links">
+					<h4>Useful Links</h4>
+					<ul class="list-unstyled">
+						<li><i class="bi bi-chevron-right"></i> <a href="#">Home</a></li>
+						<li><i class="bi bi-chevron-right"></i> <a href="#">About us</a></li>
+						<li><i class="bi bi-chevron-right"></i> <a href="#">Services</a></li>
+						<li><i class="bi bi-chevron-right"></i> <a href="#">Terms of service</a></li>
+						<li><i class="bi bi-chevron-right"></i> <a href="#">Privacy policy</a></li>
+					</ul>
+				</div>
+
+				<div class="col-lg-3 col-md-6 footer-links">
+					<h4>Our Services</h4>
+					<ul class="list-unstyled">
+						<li><i class="bi bi-chevron-right"></i> <a href="#">Web Design</a></li>
+						<li><i class="bi bi-chevron-right"></i> <a href="#">Web Development</a></li>
+						<li><i class="bi bi-chevron-right"></i> <a href="#">Product Management</a></li>
+						<li><i class="bi bi-chevron-right"></i> <a href="#">Marketing</a></li>
+						<li><i class="bi bi-chevron-right"></i> <a href="#">Graphic Design</a></li>
+					</ul>
+				</div>
+
+				<div class="col-lg-4 col-md-6 footer-newsletter">
+					<h4>Our Newsletter</h4>
+					<p>Subscribe to our newsletter and receive the latest news about our products and services!</p>
+					<form class="d-flex">
+						<input type="email" class="form-control">
+						<button type="submit" class="btn btn-danger">Subscribe</button>
+					</form>
+				</div>
+
+			</div>
+
+			<hr class="border-secondary my-4">
+
+			<div class="copy text-center pb-3">
+				<p>© Copyright <strong>Dewi</strong> All Rights Reserved</p>
+				<p>Designed by <strong>Mariem Elgendy</strong></p>
+			</div>
+		</div>
+	</footer>
+
+	<!-- scroll top -->
+	<button id="scrollTopBtn"><i class="bi bi-arrow-up"></i></button>
+
+	<!-- Links -->
+	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+		integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+		crossorigin="anonymous"></script>
+
+	<script src="main.js"></script>
+</body>
+
+</html>
